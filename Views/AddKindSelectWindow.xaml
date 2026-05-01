@@ -1,0 +1,25 @@
+<Window x:Class="KunToolbox.Views.AddKindSelectWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="选择添加类型"
+        Width="360"
+        Height="190"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="游戏工具可以添加程序或网页，请选择：" FontSize="15" FontWeight="Bold"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Content="添加程序" Width="100" Height="36" Margin="8" Click="Exe_Click"/>
+            <Button Content="添加网页" Width="100" Height="36" Margin="8" Click="Web_Click"/>
+        </StackPanel>
+
+        <Button Grid.Row="2" Content="取消" Width="86" HorizontalAlignment="Right" Click="Cancel_Click"/>
+    </Grid>
+</Window>

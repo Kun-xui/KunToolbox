@@ -1,0 +1,26 @@
+<Window x:Class="KunToolbox.Views.CategorySelectWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="选择目标分类"
+        Width="360"
+        Height="190"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="请选择要添加到哪个分类：" FontSize="15" FontWeight="Bold"/>
+
+        <ComboBox x:Name="CategoryBox" Grid.Row="1" Height="30" Margin="0,14,0,0"/>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="确定" Width="86" Margin="0,0,8,0" Click="Ok_Click"/>
+            <Button Content="取消" Width="86" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
