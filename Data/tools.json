@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "settings": {
+    "defaultAddMode": "Ask",
+    "enableBackground": true,
+    "backgroundPath": "Assets/Backgrounds/default_background.png",
+    "panelOpacity": 0.82
+  },
+  "categories": [
+    {
+      "name": "网页收藏",
+      "items": []
+    },
+    {
+      "name": "应用商店",
+      "items": []
+    },
+    {
+      "name": "游戏工具",
+      "items": []
+    },
+    {
+      "name": "硬件工具",
+      "items": []
+    },
+    {
+      "name": "自定义工具",
+      "items": []
+    },
+    {
+      "name": "其他工具",
+      "items": []
+    }
+  ]
+}
